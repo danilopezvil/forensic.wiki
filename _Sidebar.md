@@ -2,5 +2,5 @@
 
 ***
 
-### [Data Acquisition](Data Acquisition)
+### [Data Acquisition](https://github.com/danilopezvil/forensic/wiki/Data-Acquisition)
 
